@@ -361,3 +361,14 @@ button.hr-btn{border:0;cursor:pointer;font:inherit}
 #lvMap select{min-width:130px}
 
 #lvCfg{width:100%;box-sizing:border-box;font-family:ui-monospace,monospace;font-size:13px;padding:10px;border-radius:10px}
+
+/* tabela do suíço */
+.sw-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.sw-k{font-family:Anton,Impact,sans-serif;font-size:20px;min-width:64px;display:flex;flex-direction:column;line-height:1}
+.sw-k small{font-family:Inter,sans-serif;font-size:10px;letter-spacing:.04em;text-transform:uppercase;margin-top:3px;color:var(--mute)}
+.sw-row.q .sw-k{color:#3ddc84}.sw-row.out .sw-k{color:var(--mute)}.sw-row.out .sw-t{opacity:.45;filter:grayscale(1)}
+.sw-t{display:flex;flex-wrap:wrap;gap:6px}
+.sw-team{display:inline-flex;align-items:center;gap:6px}
+.sw-team .crest{transform:scale(.8);transform-origin:left center}
+#swissFull .sw-team{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:4px 10px 4px 4px;font-size:13px}
+#swissFull{margin-bottom:18px}
